@@ -1,7 +1,7 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Auvarifqi
 =================================================================================================================================
 
-AI/ML Engineer
+Data Scientist
 --------------
 
 Hey there! I’m Auva, a final-year Information and System Technology student at ITB, diving headfirst into the world of AI and data. Whether it's leading teams or coding up a storm, I’m all about making things happen.
